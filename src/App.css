@@ -1,9 +1,40 @@
+.nav-container {
+  background-color: #624E88;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.nav {
+  display: flex;
+  width: 90%;
+  justify-content: center;
+}
+
+.nav-item {
+  color: white;
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+  padding-top: 8px;
+  padding-bottom: 4px;
+  padding-right: 80px;
+  margin: auto;
+  justify-content: center;
+}
+
 .background {
   position: absolute;
-  top: 0;
+  top: 40px;
   left: 0;
   width: 100%;
-  min-height: 100vh;
+  min-height: calc(100vh - 40px);
   background: 
     linear-gradient(rgba(110, 78, 136, 0.9), rgba(98, 78, 136, 0.8)),
     url("https://i.postimg.cc/BnDv1vp7/IMG-4352.avif");
@@ -29,15 +60,15 @@
 .container {
   display: flex;
   flex-direction: column;
-  height: 100vh;
+  min-height: calc(100vh - 40px);
   align-items: center;
   text-align: center;
-  margin-top: 70px;
+  justify-content: center;
 }
 
 h1 {
   font-size: 50px;
-  font-family: "katibeh-regular";
+  font-family: "Katibeh", serif;
   color: #FFE893;
 }
 
@@ -55,6 +86,7 @@ button {
   width: 300px;
   font-weight: 700;
   text-align: center;
+  font-family: "Bricolage Grotesque", sans-serif;
 }
 
 button.account {
